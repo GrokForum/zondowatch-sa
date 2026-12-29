@@ -1,0 +1,74 @@
+{
+ "snapshots": [
+  {
+   "text_file": "extracts/response2022.txt",
+   "source_url": "https://www.gov.za/sites/default/files/gcis_document/202210/state-capture-commission-response.pdf",
+   "text_sha256": "c2432d68aa997452d144b50e056262a600cfb9d682084176fe5478112379c637",
+   "original_text_sha256": "a9bf7a4632c75a4f6f9f401377699a92dab324ae44b05bf1a4de9a531f2fdc33"
+  },
+  {
+   "text_file": "extracts/progress2025.txt",
+   "source_url": "https://www.thepresidency.gov.za/sites/default/files/2025-07/PROGRESS%20REPORT%20ON%20IMPLEMENTATION%20OF%20ACTIONS%20IN%20THE%20PRESIDENT%E2%80%99S%20RESPONSE%20TO%20THE%20RECOMMENDATIONS%20OF%20THE%20STATE%20CAPTURE%20COMMISSION.pdf",
+   "text_sha256": "a4923a70546f4971e0ecd760a7eba4bf704c7d0d00ff862deba58c826557ce96",
+   "original_text_sha256": "eacd21252984f83b2cbad5f46765bef9b1212b039175c69d4f54a54f2426571a"
+  },
+  {
+   "text_file": "extracts/siu_scopa_20260818.txt",
+   "source_url": "https://pmg.org.za/files/260818SCOPA_Presentation_on_SIU_Criminal_Referral_-_18_August_2026_Final.pdf",
+   "text_sha256": "bc24ccaacaa5f01580ea0e766246a5c242734cff2009bbce1e6c7208eea78ef8",
+   "original_text_sha256": "7a9535fd8cc969f0150dfd6148e63df402ff5a33065feeee553d7bbfe14174f0"
+  },
+  {
+   "text_file": "extracts/parl_202511.txt",
+   "source_url": "https://static.pmg.org.za/Report_on_State_Capture_Recommendations_November_2025.pdf",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "original_text_sha256": "fb9a0e52027221f039be5902063101a189ed2ad1d3f3826a9fd92e23b2a18c86"
+  },
+  {
+   "text_file": "extracts/sanews_r172.txt",
+   "source_url": "https://www.sanews.gov.za/south-africa/government-recovers-r172-billion-linked-state-capture",
+   "text_sha256": "e06127958d57950b2525b72914d740de6704801cc5368ea84a668f4ac00ddbec",
+   "original_text_sha256": "bad66ec1ef2c6a9a46843a665ba4fce7f81f16a47f6d758f82dd445239aa1b33"
+  },
+  {
+   "text_file": "extracts/sanews_r172_0.txt",
+   "source_url": "https://www.sanews.gov.za/south-africa/government-recovers-r172-billion-linked-state-capture-0",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "original_text_sha256": "24c83e8a761746939b45b4b44937eae1b7c0c0c01905f8dad807f797ec933921"
+  },
+  {
+   "text_file": "extracts/zacc34_cc.txt",
+   "source_url": "https://collections.concourt.org.za/items/669ebc2c-c379-45a1-b289-d6c1c426be6f/full",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "original_text_sha256": "3ff43c679b3f0c6d5d226506a7d052841e6c5eebaf663a6e37c3d9f9a78dcca5"
+  },
+  {
+   "text_file": "extracts/npa_transnet_20250701.txt",
+   "source_url": "https://www.npa.gov.za/media/former-transnet-executives-appear-court-charges-fraud-and-corruption",
+   "text_sha256": "c0ec46230cf6003a60240aa00541c6cdb1e1a0afe6a4dad06a802f5f6368d0d8",
+   "note": "text transcribed from the official page",
+   "original_text_sha256": "ea8c9092f8df632ef5944a5b469682e56968886a006db3fed38b2a02818e240e"
+  },
+  {
+   "text_file": "extracts/npa_estina_tax_20250411.txt",
+   "source_url": "https://www.npa.gov.za/media/accused-estina-linked-tax-case-appear-court",
+   "text_sha256": "36bdd4ffdba10b306523be151629c340efb4286338506429efda12c63ce94aec",
+   "note": "text transcribed from the official page",
+   "original_text_sha256": "0cf607b8aa9ab1fc017910f5c2bce09be8636ef62968cc4c1015f6dfa3a75a1b"
+  },
+  {
+   "text_file": "extracts/npa_agrizzi_20251106.txt",
+   "source_url": "https://www.npa.gov.za/media/agrizzi-enters-plea-and-sentence-agreement-idac-bosasa-corruption-case",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "note": "text transcribed from the official page",
+   "original_text_sha256": "5519c519964ebe0b7bf4c09e8ae39d7e9de5064ca6b4a84260b0f11cecd1ac5d"
+  },
+  {
+   "text_file": "extracts/sanews_ppa_20260918.txt",
+   "source_url": "https://www.sanews.gov.za/south-africa/godongwana-notes-constitutional-court-judgment-public-procurement-act",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "note": "text transcribed from the official page",
+   "original_text_sha256": "28e7c3e8abe37dff526a0104f97d31e8bc9a3f4a872b658389aa3758767aedf6"
+  }
+ ]
+}

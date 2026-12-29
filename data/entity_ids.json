@@ -1,0 +1,32 @@
+{
+ "source": "PublicEntityWatch entity register, data/entities/<id>.json file names",
+ "ids": [
+  "schedule-2-air-traffic-and-navigation-services-company",
+  "schedule-2-airports-company",
+  "schedule-2-alexkor-limited",
+  "schedule-2-armaments-corporation-of-south-africa",
+  "schedule-2-broadband-infrastructure-company-pty-ltd",
+  "schedule-2-cef-pty-ltd",
+  "schedule-2-denel",
+  "schedule-2-development-bank-of-southern-africa",
+  "schedule-2-eskom",
+  "schedule-2-independent-development-trust",
+  "schedule-2-industrial-development-corporation-of-south-afri",
+  "schedule-2-land-and-agricultural-bank-of-south-africa",
+  "schedule-2-sa-broadcasting-corporation-limited",
+  "schedule-2-sa-forestry-company-limited",
+  "schedule-2-sa-nuclear-energy-corporation",
+  "schedule-2-sa-post-office-limited",
+  "schedule-2-south-african-airways-limited",
+  "schedule-2-south-african-express-pty-limited",
+  "schedule-2-telkom-sa-limited",
+  "schedule-2-trans-caledon-tunnel-authority",
+  "schedule-2-transnet-limited",
+  "schedule-3a-national-student-financial-aid-scheme",
+  "schedule-3a-road-accident-fund",
+  "schedule-3a-state-information-technology-agency-soc-ltd",
+  "schedule-3a-the-south-african-national-roads-agency-soc-ltd",
+  "schedule-3a-unemployment-insurance-fund",
+  "schedule-3b-passenger-rail-agency-of-south-africa"
+ ]
+}
